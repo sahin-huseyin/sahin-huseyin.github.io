@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hüseyin Şahin | Civil Engineering, METU</title>
+<meta name="description" content="Hüseyin Şahin – M.Sc. student in Civil Engineering (Hydraulics) at METU and Research Assistant at Atılım University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c2530;
+    --muted: #5b6673;
+    --line: #dfe4ea;
+    --accent: #0b5d73;
+    --accent-soft: #e8f2f5;
+    --bg: #fbfcfd;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--bg);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+  }
+  header.top .wrap { padding-top: 56px; padding-bottom: 40px; }
+  h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 600;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  .role { font-size: 1.05rem; color: var(--muted); margin: 0; }
+  .role strong { color: var(--ink); font-weight: 500; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .links a {
+    display: inline-flex; align-items: center; gap: 8px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-size: 0.9rem; font-weight: 500;
+    color: var(--ink);
+    background: #fff;
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .links a.primary:hover { background: #094b5d; color: #fff; }
+  .orcid-id { font-variant-numeric: tabular-nums; color: var(--muted); font-weight: 400; }
+
+  nav.sections {
+    position: sticky; top: 0; z-index: 5;
+    background: rgba(251,252,253,0.94);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav.sections .wrap { display: flex; gap: 22px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; }
+  nav.sections a { color: var(--muted); font-size: 0.88rem; font-weight: 500; white-space: nowrap; }
+  nav.sections a:hover { color: var(--accent); text-decoration: none; }
+
+  main .wrap { padding-top: 16px; padding-bottom: 64px; }
+  section { padding: 36px 0 8px; scroll-margin-top: 56px; }
+  h2 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.45rem;
+    margin: 0 0 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+  p { margin: 0 0 14px; }
+  #about p { text-align: justify; hyphens: auto; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .tags li {
+    background: var(--accent-soft);
+    color: #0a4a5c;
+    border-radius: 999px;
+    padding: 5px 13px;
+    font-size: 0.88rem;
+  }
+
+  .entry { display: grid; grid-template-columns: 150px 1fr; gap: 4px 24px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .entry:first-of-type { border-top: none; padding-top: 0; }
+  .when { color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .what h3 { font-size: 1rem; font-weight: 600; margin: 0; }
+  .what .where { color: var(--muted); margin: 2px 0 0; font-size: 0.95rem; }
+  .what ul { margin: 8px 0 0; padding-left: 18px; }
+  .what li { margin-bottom: 4px; }
+  .badge {
+    display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em;
+    text-transform: uppercase; color: #8a5a00; background: #fdf3dc;
+    border-radius: 4px; padding: 1px 7px; margin-left: 6px; vertical-align: 2px;
+  }
+
+  ul.courses { columns: 2; column-gap: 32px; margin: 0 0 14px; padding-left: 18px; }
+  ul.courses li { margin-bottom: 4px; break-inside: avoid; }
+  .skills { display: grid; grid-template-columns: 150px 1fr; gap: 10px 24px; }
+  .skills dt { color: var(--muted); font-size: 0.9rem; padding-top: 2px; }
+  .skills dd { margin: 0; }
+
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+  footer .wrap { padding-top: 20px; padding-bottom: 32px; }
+
+  @media (max-width: 640px) {
+    h1 { font-size: 2rem; }
+    header.top .wrap { padding-top: 36px; padding-bottom: 28px; }
+    .entry, .skills { grid-template-columns: 1fr; }
+    .when { padding-top: 0; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 16mm 16mm 14mm; }
+    body { background: #fff; font-size: 10.5pt; line-height: 1.45; }
+    nav.sections, .links a.pdf-link, footer { display: none; }
+    header.top { border: none; }
+    header.top .wrap { padding: 0 0 6px; }
+    h1 { font-size: 22pt; }
+    .links { margin-top: 10px; }
+    .links a { padding: 3px 9px; font-size: 9pt; }
+    main .wrap { padding: 0; }
+    section { padding: 10px 0 0; }
+    h2 { break-after: avoid; }
+    h2 { font-size: 13pt; margin-bottom: 8px; padding-bottom: 3px; }
+    .entry { padding: 7px 0; grid-template-columns: 110px 1fr; break-inside: avoid; }
+    .skills { grid-template-columns: 110px 1fr; gap: 4px 18px; }
+    .tags li { padding: 2px 9px; font-size: 9pt; }
+    .wrap { padding: 0; max-width: none; }
+    a { color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Hüseyin Şahin</h1>
+    <p class="role"><strong>M.Sc. Student</strong>, Civil Engineering – Hydraulics, Middle East Technical University (METU)</p>
+    <p class="role"><strong>Research Assistant</strong>, Department of Civil Engineering, Atılım University</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/%C5%9Fahin-h%C3%BCseyin/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="primary pdf-link" href="Huseyin_Sahin_CV_ENG.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<nav class="sections" aria-label="Sections">
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#presentations">Presentations</a>
+    <a href="#languages">Languages</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a graduate student in the Hydraulics and Water Resources division of the Department of Civil Engineering at METU, and a research assistant in the Department of Civil Engineering at Atılım University. As a research assistant, I support the following undergraduate courses:</p>
+      <ul class="courses">
+        <li>Technical Drawing</li>
+        <li>Statics / Strength of Materials</li>
+        <li>Advanced Strength of Materials</li>
+        <li>Fluid Mechanics</li>
+        <li>Hydraulic Engineering</li>
+        <li>Geology and Surveying</li>
+        <li>Hydrology and Water Resources</li>
+        <li>Civil Engineering Design Project</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="entry">
+        <div class="when">2025 – 2027 (expected)</div>
+        <div class="what">
+          <h3>M.Sc., Civil Engineering (Hydraulics)</h3>
+          <p class="where">Middle East Technical University (METU), Ankara</p>
+          <ul>
+            <li>Thesis (in progress): Statistical downscaling of wind data from 27 km to 9 km resolution for the Euphrates–Tigris (Fırat–Dicle) region</li>
+            <li>Supervisor: Dr. Ali Ercan</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2025</div>
+        <div class="what">
+          <h3>B.Sc., Civil Engineering</h3>
+          <p class="where">Atılım University, Ankara</p>
+          <ul>
+            <li>Graduated top of the class in the Department of Civil Engineering</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="when">2025 – Present</div>
+        <div class="what">
+          <h3>Research Assistant</h3>
+          <p class="where">Department of Civil Engineering, Atılım University</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Summer 2024</div>
+        <div class="what">
+          <h3>Summer Intern</h3>
+          <p class="where">ASKİ – Ankara Water and Sewerage Administration, Ankara</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Summer 2024</div>
+        <div class="what">
+          <h3>Summer Intern</h3>
+          <p class="where">Rönesans Holding, Ankara</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Summer 2023</div>
+        <div class="what">
+          <h3>Summer Intern</h3>
+          <p class="where">Rönesans Holding, Ankara</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Undergraduate</div>
+        <div class="what">
+          <h3>TÜBİTAK 2209-A Research Project</h3>
+          <p class="where">University Students Research Projects Support Program, TÜBİTAK</p>
+          <ul>
+            <li>Undergraduate research project funded by the Scientific and Technological Research Council of Türkiye</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="presentations">
+      <h2>Conference Presentations</h2>
+
+      <div class="entry">
+        <div class="when">2026</div>
+        <div class="what">
+          <h3>Rainwater harvesting</h3>
+          <p class="where">MÜBAK 2026 – Atılım University Engineering Sciences and Researches Student Congress, Ankara</p>
+          <ul>
+            <li>Received the Best Paper Award</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2025</div>
+        <div class="what">
+          <h3>Porous asphalt</h3>
+          <p class="where">MÜBAK 2025 – Atılım University Engineering Sciences and Researches Student Congress, Ankara</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="languages">
+      <h2>Languages</h2>
+      <dl class="skills">
+        <dt>Turkish</dt>
+        <dd>Native</dd>
+        <dt>English</dt>
+        <dd>Advanced</dd>
+      </dl>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Hüseyin Şahin · Department of Civil Engineering, METU</div>
+</footer>
+
+</body>
+</html>
